@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Gen Z News 📰</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>News 📰 and some memes</h1>
+  <p>Stay updated on your favorite topics ✨</p>
+</header>
+
+<section class="filters">
+  <button onclick="fetchNews('general')">Trending 🔥</button>
+  <button onclick="fetchNews('technology')">Tech 💻</button>
+  <button onclick="fetchNews('sports')">Sports ⚽</button>
+  <button onclick="fetchNews('entertainment')">Entertainment 🎬</button>
+  <button onclick="fetchNews('science')">Science 🔬</button>
+  <button onclick="fetchNews('business')">Business 💼</button>
+  <button onclick="fetchNews('health')">Health 💪</button>
+  <button onclick="fetchNews('animals')">Animals 🐾</button>
+  <button onclick="fetchNews('politics')">Politics 🗳️</button>
+  <button onclick="fetchNews('memes')">Memes 😎</button>
+</section>
+
+<main id="news-container">
+  <p class="loading">Select a category to see news ⏳</p>
+</main>
+
+<footer>
+  <p>Made for Vibe Coding Homework 💙</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
